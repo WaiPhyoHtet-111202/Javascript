@@ -77,3 +77,14 @@ Javascript Operators
 -assignment Operator(=,+=,-=,etc...)
 -Logical Operator(!,|,&&)
 -Comparison Operator (<,>,!=,==,>=,<=,etc...)
+
+
+Function
+
+- Functionဆိုတာ particular taskတွေကိုပြုလုပ်နိုင်ရန်အသုံးပြုသော code blockတစ်ခု
+- Functionတစ်ခုအလုပ်လုပ်ရန်အတွက်သူ့ကိုခေါ်သုံးရန်လို
+- JSမှာFunctionတစ်ခုတည်ဆောက်ရန် ် function keyworkသုံး သူ့နောက်မှာnameထည့် ပြီးရင်parenthese() ပြီးရင်statementတွေကို{}ထဲမှာရေး
+- Parameter => parentheses()ထဲမှာvariableတစ်ခုအနေနဲ့အလုပ်လုပ် functionပြန်ခေါ်သုံးတဲ့အခါ ထည့်ထားတဲ့အရေအတွက်အတိုင်းပြန်ထည့်ပေးရန်လို
+- Arguments => parentheses()ထဲမှာကြေညာထားတဲ့parameterအတွက်ထည့်ပေးတဲ့valueကိုargumentsလို့ခေါ်
+- return => functionတစ်ခုကနေတန်ဖိုးတစ်ခုreturnပြန်ပေးချင်တဲ့အသုံး returnသည်functionတစ်ခုရဲ့last statementတစ်ခု
+- default parameter => parentheses()ထဲparameterပေးတဲ့အခါdefault valueထည့်ပြီးလုပ်နိုင် , functionပြန်ခေါ်သုံးလို့argumentမပေးထားဘူးဆိုdefaultကိုသုံးမယ်ပေးထားရင်ပေးထားတဲ့အတိုင်းပဲသုံးတယ်
