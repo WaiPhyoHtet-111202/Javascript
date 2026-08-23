@@ -88,3 +88,8 @@ Function
 - Arguments => parentheses()ထဲမှာကြေညာထားတဲ့parameterအတွက်ထည့်ပေးတဲ့valueကိုargumentsလို့ခေါ်
 - return => functionတစ်ခုကနေတန်ဖိုးတစ်ခုreturnပြန်ပေးချင်တဲ့အသုံး returnသည်functionတစ်ခုရဲ့last statementတစ်ခု
 - default parameter => parentheses()ထဲparameterပေးတဲ့အခါdefault valueထည့်ပြီးလုပ်နိုင် , functionပြန်ခေါ်သုံးလို့argumentမပေးထားဘူးဆိုdefaultကိုသုံးမယ်ပေးထားရင်ပေးထားတဲ့အတိုင်းပဲသုံးတယ်
+- function expression => functionကိုvariableတစ်ခုထဲမှာasignလုပ်ပြီးအသုံးပြုခြင်း (const run = function(){})
+  functionလို့ကြေညာပြီးမှdata typeပြောင်းသွားတာမျိုးမဖြစ်သင့်တဲ့အတွက် constနဲ့ကြေညာတာပိုကောင်း
+
+Scope
+- Javascriptမှာscope4မျိုးရှိ block scope,function scope(local scope),global scope
