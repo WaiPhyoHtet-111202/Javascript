@@ -78,7 +78,6 @@ Javascript Operators
 -Logical Operator(!,|,&&)
 -Comparison Operator (<,>,!=,==,>=,<=,etc...)
 
-
 Function
 
 - Functionဆိုတာ particular taskတွေကိုပြုလုပ်နိုင်ရန်အသုံးပြုသော code blockတစ်ခု
@@ -92,4 +91,16 @@ Function
   functionလို့ကြေညာပြီးမှdata typeပြောင်းသွားတာမျိုးမဖြစ်သင့်တဲ့အတွက် constနဲ့ကြေညာတာပိုကောင်း
 
 Scope
+
 - Javascriptမှာscope4မျိုးရှိ block scope,function scope(local scope),global scope
+
+Looping
+
+-for loop => for(state1,state2,state3){expression}
+statement2ကconditionကTrueဖြစ်နေသရွေ့loopကအလုပ်လုပ်
+eg => for(i=1,i < 5,i++){console.log('Hello World')}
+state1ကပထမဆုံးတစ်ကြိမ်ပဲrun,state3ကcode block executeပြီးသွားတိုင်းအလုပ်လုပ်
+
+-ArrayကိုLoopပတ်ရန်for of,for inအသုံးပြုနိုင်
+for of (arrayထဲကvalueတွေကိုပြန်ပေး)
+for in (arrayထဲကindex numကိုပြန်ပေး) (objectမှာသုံးမယ်ဆိုရင်keyပြန်ပေး)
