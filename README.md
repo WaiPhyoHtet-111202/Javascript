@@ -104,3 +104,6 @@ state1ကပထမဆုံးတစ်ကြိမ်ပဲrun,state3ကcode bl
 -ArrayကိုLoopပတ်ရန်for of,for inအသုံးပြုနိုင်
 for of (arrayထဲကvalueတွေကိုပြန်ပေး)
 for in (arrayထဲကindex numကိုပြန်ပေး) (objectမှာသုံးမယ်ဆိုရင်keyပြန်ပေး)
+
+-break =>Loopကိုရပ်ချင်တဲ့အခါသုံး
+-continue => လက်ရှိရောက်နေတဲ့loopကိုရပ်ချင်ရင်သုံး
