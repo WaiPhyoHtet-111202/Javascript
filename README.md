@@ -107,3 +107,8 @@ for in (arrayထဲကindex numကိုပြန်ပေး) (objectမှာ�
 
 -break =>Loopကိုရပ်ချင်တဲ့အခါသုံး
 -continue => လက်ရှိရောက်နေတဲ့loopကိုရပ်ချင်ရင်သုံး
+
+Day 8 of Learning JS
+
+Module
+-JSတွေကိုfileတစ်ခုထဲမှာမရေးပဲfileတွေခွဲပြီးရေးခြင်း module folderထဲမှာjs fileတွေထည့်ထား, html fileမှာscript moduleကိုသုံးရန်လို srcမှာapp.jsကိုထည့်,moduleနဲ့runရန်live serverလို
